@@ -1,0 +1,21 @@
+{
+    "status": "OK",
+    "message": "Success",
+    "data": [
+        {
+            "id": 1,
+            "userName": "Kannan",
+            "status": "Active"
+        },
+        {
+            "id": 2,
+            "userName": "Ravi",
+            "status": "Active"
+        },
+        {
+            "id": 3,
+            "userName": "Test",
+            "status": "Inactive"
+        }
+    ]
+}
