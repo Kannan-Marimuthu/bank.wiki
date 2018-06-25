@@ -1,0 +1,13 @@
+{
+    "status": "OK",
+    "message": "Success",
+    "data": [
+        {
+            "id": 2,
+            "accountNumber": 1002,
+            "userName": "Ravi",
+            "type": "C",
+            "balance": 1000
+        }
+    ]
+}
