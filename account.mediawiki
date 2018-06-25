@@ -1,0 +1,34 @@
+{
+    "status": "OK",
+    "message": "Success",
+    "data": [
+        {
+            "id": 1,
+            "accountNumber": 1001,
+            "userName": "Kannan",
+            "type": "S",
+            "balance": 15000
+        },
+        {
+            "id": 2,
+            "accountNumber": 1002,
+            "userName": "Ravi",
+            "type": "C",
+            "balance": 1000
+        },
+        {
+            "id": 3,
+            "accountNumber": 1003,
+            "userName": "Test",
+            "type": "S",
+            "balance": 50000
+        },
+        {
+            "id": 4,
+            "accountNumber": 1002,
+            "userName": "Kannan",
+            "type": "C",
+            "balance": 1200
+        }
+    ]
+}
