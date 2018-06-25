@@ -5,7 +5,7 @@ Exposing Details of an User by consuming User & Account services
 [Bank Repo](https://github.com/Kannan-Marimuthu/bank)
 End Points:
 * [http://localhost:1236/api/accountinfo](https://github.com/Kannan-Marimuthu/bank/wiki/accountinfo)
-* http://localhost:1236/api/accountinfo/Kannan
+* http://localhost:1236/api/accountinfo/Kannan(https://github.com/Kannan-Marimuthu/bank/wiki/accountinfokannan)
 
 ***
 
